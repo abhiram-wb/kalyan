@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    background: #fafafa;
+    color: #333;
+}
+
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #2a2a2a;
+}
+
+.nav a {
+    margin: 0 1rem;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+.nav a:hover {
+    color: #b32d2e;
+}
+
+.menu-toggle {
+    display: none;
+    cursor: pointer;
+}
+
+.menu-toggle .bar {
+    display: block;
+    width: 25px;
+    height: 3px;
+    margin: 5px;
+    background: #333;
+}
+
+
+.hero {
+    background: url('https://via.placeholder.com/1400x600') center/cover no-repeat;
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+}
+
+.hero-text p {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+}
+
+.btn {
+    background: #b32d2e;
+    color: white;
+    padding: 0.8rem 1.5rem;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+.btn:hover {
+    background: #931e23;
+}
+
+
+.products {
+    padding: 2rem;
+    text-align: center;
+}
+
+.products h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #2a2a2a;
+}
+
+.product-grid {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.product-card {
+    background: #fff;
+    padding: 1rem;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.product-card img {
+    width: 100%;
+    border-radius: 4px;
+}
+
+.product-card h3,
+.product-card p {
+    margin: 0.7rem 0;
+}
+
+
+.footer {
+    background: #222;
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0;
+    margin-top: 2rem;
+}
+
+
+@media (max-width: 768px) {
+    .nav {
+        display: none;
+        flex-direction: column;
+        background: #fff;
+        width: 100%;
+    }
+
+    .nav.active {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+}
+    </style>
+</head>
+<body>
+ 
+<header class="header">
+    <div class="logo">Kalyan Silks</div>
+    <nav class="nav">
+        <a href="#">Home</a>
+        <a href="#">Sarees</a>
+        <a href="#">Men's Wear</a>
+        <a href="#">Accessories</a>
+        <a href="#">Contact</a>
+    </nav>
+    <div class="menu-toggle" id="mobile-menu">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero-text">
+        <h1>Elegance in Every Thread</h1>
+        <p>Discover our exclusive silk collection</p>
+        <a href="kalyan.html" class="btn">Shop Now</a>
+    </div>
+</section>
+
+<section class="products">
+    <h2>Featured Products</h2>
+    <div class="product-grid">
+        <div class="product-card">
+            <img src="ppd.webp" alt="Silk Saree">
+            <h3>Silk Saree</h3>
+            <p>From ₹2,699</p>
+            <a href="#" class="btn">View</a>
+        </div>
+        <div class="product-card">
+            <img src="msw.webp" alt="Men's Dhoti">
+            <h3>Men's Dhoti</h3>
+            <p>From ₹1,499</p>
+            <a href="#" class="btn">View</a>
+        </div>
+        <div class="product-card">
+            <img src="nvs.avif" alt="Silk Dupatta">
+            <h3>Silk Dupatta</h3>
+            <p>From ₹999</p>
+            <a href="#" class="btn">View</a>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <p>&copy; 2026 Kalyan Silks. All rights reserved.</p>
+</footer>
+
+<script>
+    const menu = document.getElementById('mobile-menu');
+    const nav = document.querySelector('.nav');
+
+    menu.addEventListener('click', () => {
+        nav.classList.toggle('active');
+    });
+</script>
+
+</body>
+</html>
